@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/BIOBELLE/">
+    <title>Site BIOBELLE & A&A - Produits Bio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        body { background: #f9f9f9; color: #333; }
+        .container { max-width: 1200px; margin: auto; padding: 0 20px; }
+        header { background: #4CAF50; color: white; padding: 20px 0; text-align: center; }
+        .title { font-size: 2rem; margin-bottom: 10px; }
+        .products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 30px 0; }
+        .product { background: white; border-radius: 10px; padding: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .product img { width: 100%; height: 200px; object-fit: cover; border-radius: 5px; }
+        .price { color: #4CAF50; font-size: 1.5rem; font-weight: bold; margin: 10px 0; }
+        button { background: #4CAF50; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+        footer { background: #333; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+        @media (max-width: 768px) { .products { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="title">Bienvenue chez BIOBELLE & A&A</h1>
+            <p>Produits 100% bio pour votre santé</p>
+        </div>
+    </header>
+    
+    <main class="container">
+        <h2 style="text-align:center; margin:30px 0; color:#4CAF50;">Nos Produits</h2>
+        
+        <div class="products">
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1556228578-9c360e1d8d34" alt="Crème Bio">
+                <h3>Crème Hydratante Bio</h3>
+                <p class="price">110 MAD</p>
+                <button onclick="addToCart('Crème Bio', 110)">Ajouter au panier</button>
+            </div>
+            
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5" alt="Céréales Bio">
+                <h3>Céréales Bio Complètes</h3>
+                <p class="price">125 MAD</p>
+                <button onclick="addToCart('Céréales Bio', 125)">Ajouter au panier</button>
+            </div>
+            
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1587049633312-d628ae50a8d7" alt="Miel Bio">
+                <h3>Miel & Fruits Secs Bio</h3>
+                <p class="price">100 MAD</p>
+                <button onclick="addToCart('Miel Bio', 100)">Ajouter au panier</button>
+            </div>
+            
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136" alt="Huile Bio">
+                <h3>Huile Essentielle Bio</h3>
+                <p class="price">80 MAD</p>
+                <button onclick="addToCart('Huile Bio', 80)">Ajouter au panier</button>
+            </div>
+            
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd" alt="Shampoing Bio">
+                <h3>Shampoing Bio Doux</h3>
+                <p class="price">80 MAD</p>
+                <button onclick="addToCart('Shampoing Bio', 80)">Ajouter au panier</button>
+            </div>
+            
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574" alt="Thé Bio">
+                <h3>Thé Vert Bio</h3>
+                <p class="price">80 MAD</p>
+                <button onclick="addToCart('Thé Bio', 80)">Ajouter au panier</button>
+            </div>
+        </div>
+        
+        <div style="background:#FFF9C4; padding:20px; border-radius:5px; margin-top:30px;">
+            <h3 style="color:#F57C00;">Prix Spéciaux</h3>
+            <p>Crème: 110 MAD | Céréales: 125 MAD | Miel: 100 MAD | Autres: 80 MAD</p>
+        </div>
+    </main>
+    
+    <footer>
+        <p>📞 Contact: +212 5 XX XX XX XX</p>
+        <p>📍 Casablanca, Maroc</p>
+        <p>© 2023 BIOBELLE & A&A - Santé Naturelle</p>
+    </footer>
+    
+    <script>
+        function addToCart(name, price) {
+            alert('Ajouté: ' + name + ' - ' + price + ' MAD');
+        }
+    </script>
+</body>
+</html>
